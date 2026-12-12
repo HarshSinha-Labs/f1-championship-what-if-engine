@@ -1,6 +1,6 @@
 # GitHub publication review
 
-**Status:** Public portfolio target; local repository only, no commits or remote. The first commit still needs a curated code-first file list.
+**Status:** Published as a public, code-first repository on 12 December 2026: https://github.com/Vibe-Coder-Harsh/f1-championship-what-if-engine
 
 - **Code:** MIT license added for original code and documentation only; see LICENSE_SCOPE.md. It does not grant rights to data or other third-party material.
 - **Data source:** Jolpica-F1; its [current terms](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md) (5 Dec 2026) state non-commercial use and CC BY-NC-SA 4.0 for API data.

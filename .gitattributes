@@ -1,0 +1,16 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+*.xlsx binary
+*.xlsm binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.pptx binary
+*.pbix binary
+*.twb binary
+*.twbx binary

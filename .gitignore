@@ -1,0 +1,35 @@
+# Python environments and local caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets and machine settings
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+
+# Downloaded source snapshots stay local; use the documented collection step
+# and retain source attribution/terms when reproducing.
+data/raw/
+data/cache/
+*.sqlite
+*.db
+
+# Temporary/render intermediates
+tmp/
+*.inspect.ndjson
+
+# Public-release default: data and generated artifacts stay local until their
+# source terms and redistribution rights have been reviewed.
+data/
+outputs/

@@ -22,3 +22,8 @@ The collection step requires network access. Source data, generated tables, data
 ## License and data
 
 MIT applies to original project code and documentation only. Third-party data and generated outputs are excluded; see [license scope](LICENSE_SCOPE.md) and the [publication review](GITHUB_PUBLICATION_REVIEW.md).
+
+## Live interactive dashboard
+
+Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-championship-what-if-engine/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+

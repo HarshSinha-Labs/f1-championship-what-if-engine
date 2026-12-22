@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sector Studio | Race Intelligence</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><div class="brand"><div class="mark"><i></i><i></i><i></i></div><div><b>SECTOR<span> / </span>STUDIO</b><small>RACE INTELLIGENCE</small></div></div><div class="top-right"><span class="status"><i></i> LOCAL WORKSPACE</span><button id="help" class="ghost">Guide ?</button></div></header>
+<nav id="nav" aria-label="Analysis workspaces"></nav>
+<main>
+<section class="intro"><div><div class="eyebrow" id="kicker"></div><h1 id="title"></h1><p id="subtitle"></p></div><div id="mode" class="mode"></div></section>
+<div id="subnav" class="subnav"></div>
+<div class="workspace"><aside id="controls" class="panel controls"></aside><section id="content" aria-live="polite"></section></div>
+<footer>SECTOR STUDIO <span> / </span> Independent portfolio analysis · Sources and limitations in the guide</footer>
+</main>
+<dialog id="guide"><div class="dialog-head"><h2>Studio guide</h2><button id="closeGuide" class="ghost">Close ×</button></div><p>Choose a workspace above. Change the controls on the left, hover over charts for values, and use the playback controls where available.</p><h3>Data and simulations</h3><p>Historical views use the local project extracts. The strategy and engineering labs use an illustrative model with adjustable assumptions. Their outputs are not official F1 telemetry or calibrated race-win probabilities.</p><h3>Sources</h3><p>Backtests and championship results: Jolpica-F1. Corner telemetry: FastF1/OpenF1. Replay: OpenF1. Line geometry: OpenStreetMap contributors (ODbL). Season evidence: local 2025–2026 extracts and FIA documents listed in the season project. Check the original project documentation for source terms and dates.</p><h3>Limitations</h3><p>Scenario changes hold other conditions fixed. Race strategy uses assumed lap-time and tyre penalties. The 3D car and airflow are conceptual models. Replay timing is asynchronous and gaps older than 45 seconds are hidden. Historical backtests do not establish future accuracy.</p></dialog>
+<script src="data.js"></script><script src="app.js"></script><script src="three.min.js"></script><script src="engineering.js"></script><script src="studio_ui.js"></script>
+</body></html>
